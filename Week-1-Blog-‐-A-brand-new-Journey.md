@@ -8,6 +8,7 @@ But what am I most eager to dive into? Well, I already have a clear answer - "ga
 
 As I embark on this new academic journey, I'm looking forward to the challenges and growth that await me. And I'll stay tuned for updates on my adventures in interactive art and game design during grad school :)
 
+
 _**Post 2:**_
 
 This is the first time I draw a self-portrait using p5.js, which is funny but really tough. My self-portrait is a depiction of a character from a beloved Chinese children's animated series - Lazy Sheep, or "懒羊羊" in Chinese. I have a special affinity for this character because he embodies a carefree attitude, often approaching life's challenges with a calm demeanor. While he may be incredibly lazy, I can't help but admire his ability to enjoy life to the fullest, eating and drinking without a care in the world (a dream I share).
@@ -26,7 +27,7 @@ During the mid-stage of coloring, I encountered numerous irregular shapes that n
 <img width="1227" alt="8f1716dabcb979984475e3caa38029f" src="https://github.com/XinyuZhang00/Intro_to_comp_media/assets/144261068/3441064b-3f6b-4abb-94f8-25702735dd1a">
 
 
-Throughout the entire creation process, I couldn't help but think, "Wouldn't it be easier to do this in Photoshop?" However, I realized that this challenging process was preparing me for future artistic possibilities. Programming has the power to break through many of our limitations.
+Throughout the entire creation process, I couldn't help but think, "Wouldn't it be easier to do this in Photoshop?" However, I realized that this challenging process was preparing me for future artistic possibilities. Programming has the power to break through many of our limitations :D
 
 ![7051c271fad8e43e0a69d36c7bba8ab](https://github.com/XinyuZhang00/Intro_to_comp_media/assets/144261068/891f6c38-7a31-40f4-a6f0-34ba52a9da02)
 
