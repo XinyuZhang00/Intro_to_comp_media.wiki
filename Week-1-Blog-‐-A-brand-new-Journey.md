@@ -13,7 +13,7 @@ _**Post 2:**_
 
 This is the first time I draw a self-portrait using p5.js, which is funny but really tough. My self-portrait is the character I most want to become,which from a beloved Chinese children's animated series. I have a special affinity for this character because he embodies a carefree attitude, often approaching life's challenges with a calm demeanor. While he may be incredibly lazy, I can't help but admire his ability to enjoy life to the fullest, eating and drinking without a care in the real life.
 
-To begin my artistic endeavor, I started with a sketch on my pad and created a grid to establish coordinates. This grid would prove invaluable in speeding up my drawing process by helping me locate specific points accurately.
+At the beginning, I started with a sketch on my pad and created a grid to establish coordinates. This grid would prove invaluable in speeding up my drawing process by helping me locate specific points accurately.
 
 ![0b227389dac0af3a44216d8ec1a7254](https://github.com/XinyuZhang00/Intro_to_comp_media/assets/144261068/b08329aa-5f98-48e4-855b-ed38603cb734)
 
